@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace GymManager.Presentation.Global_Classes
 {
-    internal class clsGlobal
+    public class clsGlobal
     {
         public static clsUser CurrentUser;
     }

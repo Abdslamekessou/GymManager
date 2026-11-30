@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using GymManager.Presentation.Global_Classes;
 
 namespace GymManager.Presentation.Abonnements
 {
@@ -27,7 +28,7 @@ namespace GymManager.Presentation.Abonnements
 
             int memberId = ucMemberCardWithFilter1.MemberID;
 
-            if (ucAbonnementInfo1.SaveAbonnementInfo(memberId, 1))
+            if (ucAbonnementInfo1.SaveAbonnementInfo(memberId, clsGlobal.CurrentUser.UserID))
             {
                 
                 MessageBox.Show(

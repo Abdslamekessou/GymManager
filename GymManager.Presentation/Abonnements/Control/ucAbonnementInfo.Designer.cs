@@ -64,7 +64,7 @@ namespace GymManager.Presentation.Abonnements.Control
             this.gbInfoAbonnement.Font = new System.Drawing.Font("Segoe UI Semibold", 10F, System.Drawing.FontStyle.Bold);
             this.gbInfoAbonnement.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(16)))), ((int)(((byte)(26)))), ((int)(((byte)(45)))));
             this.gbInfoAbonnement.Location = new System.Drawing.Point(0, 0);
-            this.gbInfoAbonnement.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.gbInfoAbonnement.Margin = new System.Windows.Forms.Padding(4);
             this.gbInfoAbonnement.Name = "gbInfoAbonnement";
             this.gbInfoAbonnement.Padding = new System.Windows.Forms.Padding(27, 21, 27, 18);
             this.gbInfoAbonnement.Size = new System.Drawing.Size(1398, 341);
@@ -91,7 +91,7 @@ namespace GymManager.Presentation.Abonnements.Control
             this.cbTypeAbonnement.Font = new System.Drawing.Font("Segoe UI Semibold", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cbTypeAbonnement.FormattingEnabled = true;
             this.cbTypeAbonnement.Location = new System.Drawing.Point(248, 65);
-            this.cbTypeAbonnement.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.cbTypeAbonnement.Margin = new System.Windows.Forms.Padding(4);
             this.cbTypeAbonnement.Name = "cbTypeAbonnement";
             this.cbTypeAbonnement.Size = new System.Drawing.Size(320, 36);
             this.cbTypeAbonnement.TabIndex = 1;
@@ -112,9 +112,10 @@ namespace GymManager.Presentation.Abonnements.Control
             // dtpDateDebut
             // 
             this.dtpDateDebut.Font = new System.Drawing.Font("Segoe UI Semibold", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dtpDateDebut.Format = System.Windows.Forms.DateTimePickerFormat.Short;
+            this.dtpDateDebut.Format = System.Windows.Forms.DateTimePickerFormat.Custom;
+            this.dtpDateDebut.CustomFormat = "dd/MM/yyyy";
             this.dtpDateDebut.Location = new System.Drawing.Point(248, 130);
-            this.dtpDateDebut.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.dtpDateDebut.Margin = new System.Windows.Forms.Padding(4);
             this.dtpDateDebut.Name = "dtpDateDebut";
             this.dtpDateDebut.Size = new System.Drawing.Size(320, 34);
             this.dtpDateDebut.TabIndex = 3;
@@ -140,7 +141,7 @@ namespace GymManager.Presentation.Abonnements.Control
             this.txtPrixPaye.Font = new System.Drawing.Font("Segoe UI Semibold", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtPrixPaye.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(23)))), ((int)(((byte)(32)))), ((int)(((byte)(51)))));
             this.txtPrixPaye.Location = new System.Drawing.Point(248, 196);
-            this.txtPrixPaye.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtPrixPaye.Margin = new System.Windows.Forms.Padding(4);
             this.txtPrixPaye.Name = "txtPrixPaye";
             this.txtPrixPaye.Size = new System.Drawing.Size(262, 34);
             this.txtPrixPaye.TabIndex = 5;
@@ -179,7 +180,7 @@ namespace GymManager.Presentation.Abonnements.Control
             "Actif",
             "Inactif"});
             this.cbStatut.Location = new System.Drawing.Point(248, 258);
-            this.cbStatut.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.cbStatut.Margin = new System.Windows.Forms.Padding(4);
             this.cbStatut.Name = "cbStatut";
             this.cbStatut.Size = new System.Drawing.Size(320, 36);
             this.cbStatut.TabIndex = 8;
@@ -204,7 +205,7 @@ namespace GymManager.Presentation.Abonnements.Control
             this.txtSport.Font = new System.Drawing.Font("Segoe UI Semibold", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtSport.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(23)))), ((int)(((byte)(32)))), ((int)(((byte)(51)))));
             this.txtSport.Location = new System.Drawing.Point(854, 67);
-            this.txtSport.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtSport.Margin = new System.Windows.Forms.Padding(4);
             this.txtSport.Name = "txtSport";
             this.txtSport.ReadOnly = true;
             this.txtSport.Size = new System.Drawing.Size(299, 34);
@@ -238,9 +239,10 @@ namespace GymManager.Presentation.Abonnements.Control
             // 
             this.dtpDateFin.Enabled = false;
             this.dtpDateFin.Font = new System.Drawing.Font("Segoe UI Semibold", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dtpDateFin.Format = System.Windows.Forms.DateTimePickerFormat.Short;
+            this.dtpDateFin.Format = System.Windows.Forms.DateTimePickerFormat.Custom;
+            this.dtpDateFin.CustomFormat = "dd/MM/yyyy";
             this.dtpDateFin.Location = new System.Drawing.Point(854, 132);
-            this.dtpDateFin.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.dtpDateFin.Margin = new System.Windows.Forms.Padding(4);
             this.dtpDateFin.Name = "dtpDateFin";
             this.dtpDateFin.Size = new System.Drawing.Size(298, 34);
             this.dtpDateFin.TabIndex = 13;
@@ -277,7 +279,7 @@ namespace GymManager.Presentation.Abonnements.Control
             this.txtNombreSeances.Font = new System.Drawing.Font("Segoe UI Semibold", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtNombreSeances.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(23)))), ((int)(((byte)(32)))), ((int)(((byte)(51)))));
             this.txtNombreSeances.Location = new System.Drawing.Point(854, 198);
-            this.txtNombreSeances.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtNombreSeances.Margin = new System.Windows.Forms.Padding(4);
             this.txtNombreSeances.Name = "txtNombreSeances";
             this.txtNombreSeances.ReadOnly = true;
             this.txtNombreSeances.Size = new System.Drawing.Size(299, 34);
@@ -302,7 +304,7 @@ namespace GymManager.Presentation.Abonnements.Control
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(243)))), ((int)(((byte)(244)))), ((int)(((byte)(246)))));
             this.Controls.Add(this.gbInfoAbonnement);
             this.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "ucAbonnementInfo";
             this.Size = new System.Drawing.Size(1398, 341);
             this.Load += new System.EventHandler(this.ucAbonnementInfo_Load);
