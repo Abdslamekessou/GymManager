@@ -169,7 +169,7 @@ namespace GymManager.Presentation.Personnes
             this.lblFirstName.AutoSize = true;
             this.lblFirstName.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblFirstName.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(23)))), ((int)(((byte)(32)))), ((int)(((byte)(51)))));
-            this.lblFirstName.Location = new System.Drawing.Point(34, 112);
+            this.lblFirstName.Location = new System.Drawing.Point(765, 109);
             this.lblFirstName.Name = "lblFirstName";
             this.lblFirstName.Size = new System.Drawing.Size(136, 32);
             this.lblFirstName.TabIndex = 2;
@@ -179,11 +179,11 @@ namespace GymManager.Presentation.Personnes
             // 
             this.txtFirstName.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtFirstName.Font = new System.Drawing.Font("Segoe UI Semibold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtFirstName.Location = new System.Drawing.Point(338, 107);
+            this.txtFirstName.Location = new System.Drawing.Point(917, 102);
             this.txtFirstName.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.txtFirstName.Name = "txtFirstName";
             this.txtFirstName.Size = new System.Drawing.Size(309, 39);
-            this.txtFirstName.TabIndex = 3;
+            this.txtFirstName.TabIndex = 2;
             this.txtFirstName.Validating += new System.ComponentModel.CancelEventHandler(this.ValidateEmptyTextBox);
             // 
             // lblLastName
@@ -191,7 +191,7 @@ namespace GymManager.Presentation.Personnes
             this.lblLastName.AutoSize = true;
             this.lblLastName.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblLastName.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(23)))), ((int)(((byte)(32)))), ((int)(((byte)(51)))));
-            this.lblLastName.Location = new System.Drawing.Point(765, 109);
+            this.lblLastName.Location = new System.Drawing.Point(34, 109);
             this.lblLastName.Name = "lblLastName";
             this.lblLastName.Size = new System.Drawing.Size(93, 32);
             this.lblLastName.TabIndex = 4;
@@ -201,11 +201,11 @@ namespace GymManager.Presentation.Personnes
             // 
             this.txtLastName.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtLastName.Font = new System.Drawing.Font("Segoe UI Semibold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtLastName.Location = new System.Drawing.Point(917, 105);
+            this.txtLastName.Location = new System.Drawing.Point(338, 109);
             this.txtLastName.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.txtLastName.Name = "txtLastName";
             this.txtLastName.Size = new System.Drawing.Size(320, 39);
-            this.txtLastName.TabIndex = 5;
+            this.txtLastName.TabIndex = 0;
             this.txtLastName.Validating += new System.ComponentModel.CancelEventHandler(this.ValidateEmptyTextBox);
             // 
             // lblPhone
@@ -227,7 +227,7 @@ namespace GymManager.Presentation.Personnes
             this.txtPhone.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.txtPhone.Name = "txtPhone";
             this.txtPhone.Size = new System.Drawing.Size(309, 39);
-            this.txtPhone.TabIndex = 7;
+            this.txtPhone.TabIndex = 3;
             this.txtPhone.Validating += new System.ComponentModel.CancelEventHandler(this.ValidateEmptyTextBox);
             // 
             // lblEmail
@@ -249,7 +249,7 @@ namespace GymManager.Presentation.Personnes
             this.txtEmail.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.txtEmail.Name = "txtEmail";
             this.txtEmail.Size = new System.Drawing.Size(320, 39);
-            this.txtEmail.TabIndex = 9;
+            this.txtEmail.TabIndex = 4;
             this.txtEmail.Validating += new System.ComponentModel.CancelEventHandler(this.txtEmail_Validating);
             // 
             // lblDateOfBirth
@@ -273,7 +273,7 @@ namespace GymManager.Presentation.Personnes
             this.dtpDateOfBirth.MinDate = new System.DateTime(1900, 1, 1, 0, 0, 0, 0);
             this.dtpDateOfBirth.Name = "dtpDateOfBirth";
             this.dtpDateOfBirth.Size = new System.Drawing.Size(309, 39);
-            this.dtpDateOfBirth.TabIndex = 18;
+            this.dtpDateOfBirth.TabIndex = 5;
             this.dtpDateOfBirth.Value = new System.DateTime(2000, 12, 31, 0, 0, 0, 0);
             // 
             // lblGender
@@ -296,7 +296,7 @@ namespace GymManager.Presentation.Personnes
             this.rbMale.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.rbMale.Name = "rbMale";
             this.rbMale.Size = new System.Drawing.Size(142, 36);
-            this.rbMale.TabIndex = 20;
+            this.rbMale.TabIndex = 6;
             this.rbMale.TabStop = true;
             this.rbMale.Text = "Homme";
             this.rbMale.UseVisualStyleBackColor = true;
@@ -310,7 +310,7 @@ namespace GymManager.Presentation.Personnes
             this.rbFemale.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.rbFemale.Name = "rbFemale";
             this.rbFemale.Size = new System.Drawing.Size(139, 36);
-            this.rbFemale.TabIndex = 19;
+            this.rbFemale.TabIndex = 7;
             this.rbFemale.Text = "Femme";
             this.rbFemale.UseVisualStyleBackColor = true;
             this.rbFemale.Click += new System.EventHandler(this.rbFemale_Click);
@@ -350,7 +350,7 @@ namespace GymManager.Presentation.Personnes
             this.btnSelectPhoto.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.btnSelectPhoto.Name = "btnSelectPhoto";
             this.btnSelectPhoto.Size = new System.Drawing.Size(276, 73);
-            this.btnSelectPhoto.TabIndex = 16;
+            this.btnSelectPhoto.TabIndex = 8;
             this.btnSelectPhoto.Text = "Sélectionner une photo";
             this.btnSelectPhoto.UseVisualStyleBackColor = false;
             this.btnSelectPhoto.Click += new System.EventHandler(this.btnSelectPhoto_Click);
@@ -366,7 +366,7 @@ namespace GymManager.Presentation.Personnes
             this.btnRemovePhoto.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.btnRemovePhoto.Name = "btnRemovePhoto";
             this.btnRemovePhoto.Size = new System.Drawing.Size(279, 50);
-            this.btnRemovePhoto.TabIndex = 17;
+            this.btnRemovePhoto.TabIndex = 9;
             this.btnRemovePhoto.Text = "Supprimer la photo";
             this.btnRemovePhoto.UseVisualStyleBackColor = false;
             this.btnRemovePhoto.Click += new System.EventHandler(this.btnRemovePhoto_Click);

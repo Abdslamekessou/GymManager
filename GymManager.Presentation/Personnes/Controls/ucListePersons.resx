@@ -411,23 +411,8 @@
   <data name="deleteToolStripMenuItem.Text" xml:space="preserve">
     <value>Supprimer</value>
   </data>
-  <data name="toolStripSeparator1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>228, 6</value>
-  </data>
-  <data name="sendEmailToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>231, 32</value>
-  </data>
-  <data name="sendEmailToolStripMenuItem.Text" xml:space="preserve">
-    <value>Envoyer un email</value>
-  </data>
-  <data name="phoneCallToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>231, 32</value>
-  </data>
-  <data name="phoneCallToolStripMenuItem.Text" xml:space="preserve">
-    <value>Appeler</value>
-  </data>
   <data name="cmsPeople.Size" type="System.Drawing.Size, System.Drawing">
-    <value>232, 208</value>
+    <value>232, 138</value>
   </data>
   <data name="&gt;&gt;cmsPeople.Name" xml:space="preserve">
     <value>cmsPeople</value>
@@ -622,24 +607,6 @@
     <value>deleteToolStripMenuItem</value>
   </data>
   <data name="&gt;&gt;deleteToolStripMenuItem.Type" xml:space="preserve">
-    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;toolStripSeparator1.Name" xml:space="preserve">
-    <value>toolStripSeparator1</value>
-  </data>
-  <data name="&gt;&gt;toolStripSeparator1.Type" xml:space="preserve">
-    <value>System.Windows.Forms.ToolStripSeparator, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;sendEmailToolStripMenuItem.Name" xml:space="preserve">
-    <value>sendEmailToolStripMenuItem</value>
-  </data>
-  <data name="&gt;&gt;sendEmailToolStripMenuItem.Type" xml:space="preserve">
-    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;phoneCallToolStripMenuItem.Name" xml:space="preserve">
-    <value>phoneCallToolStripMenuItem</value>
-  </data>
-  <data name="&gt;&gt;phoneCallToolStripMenuItem.Type" xml:space="preserve">
     <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;errorProvider1.Name" xml:space="preserve">
